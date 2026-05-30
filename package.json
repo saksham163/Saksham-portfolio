@@ -1,0 +1,20 @@
+{
+  "name": "saksham-mehta-portfolio",
+  "version": "1.0.0",
+  "description": "Minimal Resume Showcase Website for Saksham Mehta",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx browser-sync start --server --files \"*.html, *.css, *.js\""
+  },
+  "keywords": [
+    "portfolio",
+    "resume",
+    "minimalist",
+    "analytics"
+  ],
+  "author": "Saksham Mehta",
+  "license": "ISC",
+  "devDependencies": {
+    "browser-sync": "^3.0.3"
+  }
+}

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saksham Mehta | Marketing & Business Analytics Portfolio</title>
+    <meta name="description" content="Portfolio of Saksham Mehta, PGDM in Marketing & Business Analytics from Jaipuria Institute of Management. SQL, Python, Excel, and Workflow Automation specialist.">
+    <!-- Google Fonts: Space Grotesk for Headings, Inter for Body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS File -->
+    <link rel="stylesheet" href="index.css">
+    <!-- Lucide Icons for premium feel -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Smooth Scroll Indicator Bar -->
+    <div id="scroll-indicator"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo">SM<span>.</span></a>
+            <nav class="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#academics" class="nav-link">Academics</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link nav-btn">Let's Connect</a>
+            </nav>
+            <button class="mobile-toggle" aria-label="Toggle Menu" id="mobile-toggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav">
+        <nav class="mobile-menu">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#academics" class="mobile-link">Academics</a>
+            <a href="#experience" class="mobile-link">Experience</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#achievements" class="mobile-link">Achievements</a>
+            <a href="#contact" class="mobile-link">Let's Connect</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-glow"></div>
+            <div class="container hero-container-layout">
+                <div class="hero-text-block">
+                    <div class="hero-tag scroll-reveal">Open to Full-Time Roles & Opportunities</div>
+                    <h1 class="hero-title scroll-reveal delay-1">
+                        Saksham <span class="highlight">Mehta</span>
+                    </h1>
+                    <p class="hero-subtitle scroll-reveal delay-2">
+                        PGDM Student specializing in <span class="accent-text">Marketing & Business Analytics</span>. Translating complex data into actionable market insights and building smart automation workflows.
+                    </p>
+                    <div class="hero-actions scroll-reveal delay-3">
+                        <a href="#experience" class="btn btn-primary">View Experience</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                    <div class="hero-socials scroll-reveal delay-4">
+                        <a href="mailto:saksham.mehta.26n@jaipuria.ac.in" class="social-item" title="Email Saksham">
+                            <i data-lucide="mail"></i>
+                            <span>saksham.mehta.26n@jaipuria.ac.in</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/saksham09mehta" target="_blank" rel="noopener noreferrer" class="social-item" title="LinkedIn Profile">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin" style="color: var(--accent);"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <span>linkedin.com/in/saksham09mehta</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Profile Image (Right Column) -->
+                <div class="hero-profile-block scroll-reveal delay-2">
+                    <div class="profile-image-frame">
+                        <div class="profile-frame-border"></div>
+                        <div class="profile-image-container">
+                            <img src="Profile.jpeg" alt="Saksham Mehta Profile Picture" class="profile-image">
+                            <div class="profile-overlay-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-scroll-indicator">
+                <span class="mouse-icon">
+                    <span class="wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About & Overview Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">01 // Profile</span>
+                    <h2 class="section-title">The Strategy & Analytics Mix</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text scroll-reveal delay-1">
+                        <p>
+                            I bridge the gap between creative marketing strategy and hardcore business analytics. Pursuing my PGDM with a dual focus, I leverage tools like SQL, Excel, and Python to extract meaningful consumer behaviors, while my experience in graphic design and branding allows me to craft campaigns that resonate.
+                        </p>
+                        <p>
+                            Whether performing deep competitive landscape analyses, automating repetitive tasks with N8N, or setting up interactive Power BI dashboards, I strive for efficiency, clarity, and real-world impact.
+                        </p>
+                    </div>
+                    
+                    <!-- Middle Column: Venn Intersection Line Art -->
+                    <div class="about-visual scroll-reveal delay-2">
+                        <svg class="vector-art about-art" width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Outer technical ring -->
+                            <circle cx="150" cy="150" r="140" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
+                            
+                            <!-- Left Sphere: Marketing (Creative) -->
+                            <circle cx="115" cy="150" r="65" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+                            <circle cx="115" cy="150" r="65" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="6 6" class="spin-slow-reverse"/>
+                            <text x="75" y="154" fill="var(--text-secondary)" font-family="var(--font-heading)" font-size="10" letter-spacing="0.1em">CREATIVE</text>
+                            
+                            <!-- Right Sphere: Analytics (Data) -->
+                            <circle cx="185" cy="150" r="65" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+                            <circle cx="185" cy="150" r="65" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 3" class="spin-slow"/>
+                            <text x="195" y="154" fill="var(--text-secondary)" font-family="var(--font-heading)" font-size="10" letter-spacing="0.1em">ANALYTICS</text>
+                            
+                            <!-- Intersection Vertical Line & Glowing Nodes -->
+                            <line x1="150" y1="85" x2="150" y2="215" stroke="var(--accent)" stroke-width="1" stroke-dasharray="4 4" />
+                            <circle cx="150" cy="98" r="3" fill="var(--accent)" />
+                            <circle cx="150" cy="202" r="3" fill="var(--accent)" />
+                            
+                            <!-- Core Intersection Point (The Mix) -->
+                            <circle cx="150" cy="150" r="5" fill="var(--accent)" />
+                            <circle cx="150" cy="150" r="12" stroke="var(--accent)" stroke-width="1" class="pulse-node" />
+                            <text x="135" y="132" fill="var(--accent)" font-family="var(--font-heading)" font-size="9" font-weight="600" letter-spacing="0.05em">STRATEGY</text>
+                        </svg>
+                    </div>
+
+                    <div class="about-stats scroll-reveal delay-3">
+                        <!-- PGDM Stat Card -->
+                        <div class="stat-card">
+                            <h3 class="stat-number highlight">PGDM</h3>
+                            <p class="stat-label">Marketing & Business Analytics</p>
+                            <div class="stat-popup">
+                                <h4 class="popup-title highlight">PGDM Dual Program</h4>
+                                <p class="popup-text">Bridging quantitative business modeling, targeted consumer research, predictive analytics, and executive brand marketing campaigns.</p>
+                            </div>
+                        </div>
+                        <!-- Advanced Stat Card -->
+                        <div class="stat-card">
+                            <h3 class="stat-number highlight">Advanced</h3>
+                            <p class="stat-label">Excel Pivot & Data Analysis</p>
+                            <div class="stat-popup">
+                                <h4 class="popup-title highlight">Advanced Excel</h4>
+                                <p class="popup-text">Mastering complex database connections, multi-source Power Queries, dynamic pivot matrices, nested formulations, and business modeling.</p>
+                            </div>
+                        </div>
+                        <!-- Workflow Stat Card -->
+                        <div class="stat-card">
+                            <h3 class="stat-number highlight">Workflow</h3>
+                            <p class="stat-label">Automation with N8N</p>
+                            <div class="stat-popup">
+                                <h4 class="popup-title highlight">Workflow Automation</h4>
+                                <p class="popup-text">Building resilient web service pipelines, synchronizing CRM structures, triggering automatic data parsing, and eliminating operational redundancies.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academics Section -->
+        <section id="academics" class="academics-section section-padding alt-bg">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">02 // Education</span>
+                    <h2 class="section-title">Academic Foundation</h2>
+                </div>
+                <div class="academics-grid scroll-reveal delay-1">
+                    <!-- PGDM -->
+                    <div class="academic-card">
+                        <div class="academic-badge">Current</div>
+                        <span class="academic-year">2024 — 2026</span>
+                        <h3 class="academic-degree">PGDM</h3>
+                        <p class="academic-major">Marketing & Business Analytics</p>
+                        <h4 class="academic-institution">Jaipuria Institute of Management, Noida</h4>
+                    </div>
+                    <!-- BBA -->
+                    <div class="academic-card">
+                        <span class="academic-year">2020 — 2023</span>
+                        <h3 class="academic-degree">BBA</h3>
+                        <p class="academic-major">Bachelor of Business Administration</p>
+                        <h4 class="academic-institution">S.S. Jain Subodh PG College, Jaipur</h4>
+                    </div>
+                    <!-- Class XII -->
+                    <div class="academic-card">
+                        <span class="academic-year">2019 — 2020</span>
+                        <h3 class="academic-degree">Class XII (CBSE)</h3>
+                        <p class="academic-major">Commerce Stream</p>
+                        <h4 class="academic-institution">Mahaveer Public School, Jaipur</h4>
+                    </div>
+                    <!-- Class X -->
+                    <div class="academic-card">
+                        <span class="academic-year">2017 — 2018</span>
+                        <h3 class="academic-degree">Class X (CBSE)</h3>
+                        <p class="academic-major">General Academics</p>
+                        <h4 class="academic-institution">Mahaveer Public School, Jaipur</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section (Timeline) -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">03 // Experience</span>
+                    <h2 class="section-title">Professional Journey</h2>
+                </div>
+                <div class="timeline scroll-reveal delay-1">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">May — June (Summer Internship)</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Marketing Intern</h3>
+                                    <h4 class="timeline-company highlight">Hindustan Coca-Cola Beverages (HCCB), Mumbai</h4>
+                                </div>
+                                <span class="company-badge">FMCG Leader</span>
+                            </div>
+                            <div class="timeline-project">
+                                <strong>Project Title:</strong> Understanding the Indian Beverages Landscape: A Market & Competitor Study at Coca-Cola
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>
+                                    <i data-lucide="check-circle-2" class="bullet-icon"></i>
+                                    <span>Collected and analysed quantitative and qualitative data from <strong>50+ hotel and retail respondents</strong>, using Excel to generate market insights that supported the launch feasibility analysis for a premium water product in South Mumbai.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2" class="bullet-icon"></i>
+                                    <span>Analysed customer preferences and price sensitivity matrix to evaluate the market potential and commercial viability of premium mineral water.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2" class="bullet-icon"></i>
+                                    <span>Performed deep competitor analysis in the beverages sector, focusing closely on competitor product range, pricing strategies, and point-of-sale branding tactics.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2" class="bullet-icon"></i>
+                                    <span>Utilised Microsoft Excel to efficiently organise extensive survey data, filter complex responses, and support statistical and basic data analysis during research.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2" class="bullet-icon"></i>
+                                    <span>Accompanied the Market Growth Representative on daily market visits to observe direct shop interactions, understand order-taking processes, and learn practical retail relationship management.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding alt-bg">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">04 // Capabilities</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                </div>
+                
+                <!-- Skills Line Art / Automation flow connector -->
+                <div class="skills-art-wrapper scroll-reveal delay-1">
+                    <svg class="vector-art skills-art" width="100%" height="60" viewBox="0 0 800 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Connecting data pipe -->
+                        <path d="M20 30 H780" stroke="rgba(255,255,255,0.03)" stroke-width="2"/>
+                        <path d="M20 30 H780" stroke="var(--accent)" stroke-width="2" stroke-dasharray="15 35" class="flow-line"/>
+                        
+                        <!-- Flow Nodes -->
+                        <circle cx="60" cy="30" r="5" fill="var(--bg-secondary)" stroke="var(--accent)" stroke-width="2"/>
+                        <circle cx="200" cy="30" r="5" fill="var(--bg-secondary)" stroke="var(--accent)" stroke-width="2"/>
+                        <circle cx="340" cy="30" r="5" fill="var(--bg-secondary)" stroke="var(--accent)" stroke-width="2"/>
+                        <circle cx="480" cy="30" r="5" fill="var(--bg-secondary)" stroke="var(--accent)" stroke-width="2"/>
+                        <circle cx="620" cy="30" r="5" fill="var(--bg-secondary)" stroke="var(--accent)" stroke-width="2"/>
+                        <circle cx="740" cy="30" r="5" fill="var(--bg-secondary)" stroke="var(--accent)" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Excel -->
+                    <div class="skill-card scroll-reveal delay-1">
+                        <div class="skill-icon-wrap">
+                            <i data-lucide="table-properties"></i>
+                        </div>
+                        <h3 class="skill-title">Microsoft Excel</h3>
+                        <p class="skill-desc">Pivot Tables, Advanced Functions, Interactive Charts, and Data Filtering.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Advanced</span>
+                            <div class="progress-bar"><span class="progress-fill" style="width: 90%;"></span></div>
+                        </div>
+                        <div class="stat-popup">
+                            <h4 class="popup-title highlight">Advanced Excel</h4>
+                            <p class="popup-text">Mastering complex database connections, multi-source Power Queries, dynamic pivot matrices, nested formulations, and business modeling.</p>
+                        </div>
+                    </div>
+                    <!-- SQL -->
+                    <div class="skill-card scroll-reveal delay-2">
+                        <div class="skill-icon-wrap">
+                            <i data-lucide="database"></i>
+                        </div>
+                        <h3 class="skill-title">SQL</h3>
+                        <p class="skill-desc">Relational Database Queries, Complex Joins, Filtering, and Aggregations.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Intermediate</span>
+                            <div class="progress-bar"><span class="progress-fill" style="width: 70%;"></span></div>
+                        </div>
+                        <div class="stat-popup">
+                            <h4 class="popup-title highlight">Database Analytics</h4>
+                            <p class="popup-text">Writing relational queries, managing complex database joins, optimizing table filters, aggregating datasets, and supplying clean data layers for business modeling.</p>
+                        </div>
+                    </div>
+                    <!-- N8N -->
+                    <div class="skill-card scroll-reveal delay-3">
+                        <div class="skill-icon-wrap">
+                            <i data-lucide="git-branch"></i>
+                        </div>
+                        <h3 class="skill-title">N8N Workflow Automation</h3>
+                        <p class="skill-desc">Creating automated API connectors, business logic pipelines, and system integrations.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Intermediate</span>
+                            <div class="progress-bar"><span class="progress-fill" style="width: 65%;"></span></div>
+                        </div>
+                        <div class="stat-popup">
+                            <h4 class="popup-title highlight">Workflow Automation</h4>
+                            <p class="popup-text">Building resilient web service pipelines, synchronizing CRM structures, triggering automatic data parsing, and eliminating operational redundancies.</p>
+                        </div>
+                    </div>
+                    <!-- Python -->
+                    <div class="skill-card scroll-reveal delay-1">
+                        <div class="skill-icon-wrap">
+                            <i data-lucide="code"></i>
+                        </div>
+                        <h3 class="skill-title">Python</h3>
+                        <p class="skill-desc">Basic Data Analysis using Pandas and NumPy libraries for processing datasets.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Beginner</span>
+                            <div class="progress-bar"><span class="progress-fill" style="width: 45%;"></span></div>
+                        </div>
+                        <div class="stat-popup">
+                            <h4 class="popup-title highlight">Python Data Analysis</h4>
+                            <p class="popup-text">Utilizing scientific libraries like Pandas and NumPy to clean massive datasets, perform statistical aggregations, and automate raw data processing.</p>
+                        </div>
+                    </div>
+                    <!-- Power BI -->
+                    <div class="skill-card scroll-reveal delay-2">
+                        <div class="skill-icon-wrap">
+                            <i data-lucide="bar-chart-3"></i>
+                        </div>
+                        <h3 class="skill-title">Power BI</h3>
+                        <p class="skill-desc">Developing clean dashboards, metrics visualizations, and business intelligence views.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Beginner</span>
+                            <div class="progress-bar"><span class="progress-fill" style="width: 40%;"></span></div>
+                        </div>
+                        <div class="stat-popup">
+                            <h4 class="popup-title highlight">Business Intelligence</h4>
+                            <p class="popup-text">Building interactive reporting dashboards, mapping enterprise metrics, designing visual KPI tracking reports, and enabling data-driven corporate leadership.</p>
+                        </div>
+                    </div>
+                    <!-- Illustrator -->
+                    <div class="skill-card scroll-reveal delay-3">
+                        <div class="skill-icon-wrap">
+                            <i data-lucide="palette"></i>
+                        </div>
+                        <h3 class="skill-title">Adobe Illustrator</h3>
+                        <p class="skill-desc">Vector illustration, graphic design, layout design, and digital identity branding.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Beginner</span>
+                            <div class="progress-bar"><span class="progress-fill" style="width: 45%;"></span></div>
+                        </div>
+                        <div class="stat-popup">
+                            <h4 class="popup-title highlight">Vector & Graphic Design</h4>
+                            <p class="popup-text">Crafting dynamic brand identities, designing custom marketing collaterals, organizing typographical layouts, and creating apparel assets.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Positions of Responsibility -->
+        <section id="achievements" class="achievements-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">05 // Leadership</span>
+                    <h2 class="section-title">Roles & Extracurriculars</h2>
+                </div>
+                <div class="achievements-grid">
+                    <!-- Discipline & GR Committee -->
+                    <div class="achievement-card scroll-reveal delay-1">
+                        <div class="card-top">
+                            <span class="achievement-year">2023 — 2024</span>
+                            <span class="achievement-category">Leadership</span>
+                        </div>
+                        <h3 class="achievement-title">Discipline & GR Committee</h3>
+                        <p class="achievement-desc">
+                            Assisted in maintaining discipline, decorum, and operational order during college events, daily campus schedules, and high-traffic activities. Developed core skills in teamwork, communication, and fast-paced crisis-handling through real-time, on-ground problem-solving.
+                        </p>
+                    </div>
+
+                    <!-- Freelance Graphic Designer -->
+                    <div class="achievement-card scroll-reveal delay-2">
+                        <div class="card-top">
+                            <span class="achievement-year">2022 — 2023</span>
+                            <span class="achievement-category">Creative</span>
+                        </div>
+                        <h3 class="achievement-title">Freelance Graphic Designer</h3>
+                        <p class="achievement-desc">
+                            Served as a Freelance Graphic Designer for a budding clothing brand startup. Designed custom typography-based T-shirt graphics, core brand logos, and custom business/visiting cards, significantly enhancing visual appeal, brand cohesion, and physical marketing outreach.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Certifications & Interests Sidebar-style Grid -->
+                <div class="misc-grid">
+                    <!-- Certifications -->
+                    <div class="misc-card scroll-reveal delay-1">
+                        <h3 class="misc-title">
+                            <i data-lucide="award"></i> Certifications
+                        </h3>
+                        <ul class="cert-list">
+                            <li>
+                                <div class="cert-info">
+                                    <span class="cert-name">Basics of Accounting</span>
+                                    <span class="cert-org">iJaipuria</span>
+                                </div>
+                                <span class="cert-year">2024</span>
+                            </li>
+                            <li>
+                                <div class="cert-info">
+                                    <span class="cert-name">Excel Essentials for Beginners</span>
+                                    <span class="cert-org">iJaipuria</span>
+                                </div>
+                                <span class="cert-year">2024</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Interests -->
+                    <div class="misc-card scroll-reveal delay-2">
+                        <h3 class="misc-title">
+                            <i data-lucide="smile"></i> Personal Interests
+                        </h3>
+                        <div class="interests-tags">
+                            <span class="interest-tag"><i data-lucide="dumbbell"></i> Fitness</span>
+                            <span class="interest-tag"><i data-lucide="trophy"></i> Sports</span>
+                            <span class="interest-tag"><i data-lucide="compass"></i> Travelling</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding alt-bg">
+            <div class="container contact-container">
+                <div class="contact-header scroll-reveal">
+                    <span class="section-tag">06 // Connect</span>
+                    <h2 class="section-title">Let's Build Something Together</h2>
+                    <p class="contact-subtitle">
+                        Whether you want to discuss business analytics, marketing roles, workflow automation, or just grab a virtual coffee—feel free to drop a message!
+                    </p>
+                </div>
+                <div class="contact-links-grid scroll-reveal delay-1">
+                    <!-- Email Card -->
+                    <a href="mailto:saksham.mehta.26n@jaipuria.ac.in" class="contact-card">
+                        <div class="contact-icon-wrap">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <h3 class="contact-card-title">Email Me</h3>
+                        <p class="contact-card-value">saksham.mehta.26n@jaipuria.ac.in</p>
+                        <span class="contact-card-action">Send Message <i data-lucide="arrow-right"></i></span>
+                    </a>
+                    <!-- LinkedIn Card -->
+                    <a href="https://www.linkedin.com/in/saksham09mehta" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon-wrap">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin" style="color: var(--accent);"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </div>
+                        <h3 class="contact-card-title">LinkedIn</h3>
+                        <p class="contact-card-value">linkedin.com/in/saksham09mehta</p>
+                        <span class="contact-card-action">Let's Connect <i data-lucide="arrow-right"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="copyright">&copy; <span id="current-year">2026</span> Saksham Mehta. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="mailto:saksham.mehta.26n@jaipuria.ac.in" class="footer-social-item" title="Email Saksham">
+                    <i data-lucide="mail"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/saksham09mehta" target="_blank" rel="noopener noreferrer" class="footer-social-item" title="LinkedIn Profile">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+            </div>
+            <p class="made-by">Designed with absolute precision.</p>
+        </div>
+    </footer>
+
+    <!-- JS File -->
+    <script src="app.js"></script>
+</body>
+</html>
